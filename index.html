@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support me</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="profile.js"></script>
+<script defer src="art.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<main>
+<header>
+  <div class="hearts" aria-hidden="true"><i></i><i></i><i></i></div>
+  <button id="share" aria-label="Share this page" title="Share this page"><svg viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M6 11H4v10h16V11h-2"/></svg></button>
+</header>
+<section>
+<canvas id="cat" width="54" height="32" aria-hidden="true"></canvas>
+<h1></h1>
+<p id="bio"></p>
+<div class="links">
+<a id="coffee" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 32 32"><path fill="white" d="M6 9h20l-3 20H9z"/><path fill="#392938" d="M7 14h18l-1 9H8z"/><path fill="white" d="M4 10V7h3l1-4h16l1 4h3v3zM7 7h18"/></svg>
+Buy Me a Coffee
+<svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+</a>
+<button id="qr">
+<svg viewBox="0 0 32 32" fill="currentColor" stroke="none"><path fill-rule="evenodd" d="M2 2h12v12H2zm3 3v6h6V5zm2 2h2v2H7zm11-5h12v12H18zm3 3v6h6V5zm2 2h2v2h-2zM2 18h12v12H2zm3 3v6h6v-6zm2 2h2v2H7zm11-5h4v4h-4zm8 0h4v8h-4zm-4 4h4v8h-8v-4h4zm6 6h2v2h-2z"/></svg>
+Support via QR Ph
+<svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>
+</button>
+</div>
+<footer>Thanks for stopping by!</footer>
+</section>
+</main>
+<dialog aria-labelledby="title">
+<form method="dialog"><button aria-label="Close">×</button></form>
+<h2 id="title"></h2><p id="message"></p>
+<img hidden alt="QR Ph payment code" id="code">
+<a hidden id="save" download="qrph.png">Save QR code</a>
+<input hidden aria-label="Page address" readonly>
+</dialog>
+</body>
+</html>
