@@ -20,6 +20,7 @@
 <canvas id="cat" width="54" height="32" aria-hidden="true"></canvas>
 <h1></h1>
 <p id="bio"></p>
+<p class="support-message"><strong id="thanks"></strong><span id="support-note"></span></p>
 <div class="links">
 <a id="coffee" target="_blank" rel="noopener noreferrer">
 <svg viewBox="0 0 32 32"><path fill="white" d="M6 9h20l-3 20H9z"/><path fill="#392938" d="M7 14h18l-1 9H8z"/><path fill="white" d="M4 10V7h3l1-4h16l1 4h3v3zM7 7h18"/></svg>
@@ -36,11 +37,18 @@ Support via QR Ph
 </section>
 </main>
 <dialog aria-labelledby="title">
+<header>
+<div class="hearts" aria-hidden="true"><i></i><i></i><i></i></div>
 <form method="dialog"><button aria-label="Close">×</button></form>
+</header>
+<div class="dialog-body">
 <h2 id="title"></h2><p id="message"></p>
 <img hidden alt="QR Ph payment code" id="code">
-<a hidden id="save" download="qrph.png">Save QR code</a>
+<a hidden id="save" download="qrph.png">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
+Save QR code</a>
 <input hidden aria-label="Page address" readonly>
+</div>
 </dialog>
 </body>
 </html>

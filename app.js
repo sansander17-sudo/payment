@@ -2,6 +2,8 @@
 document.title = 'Support ' + profile.name;
 get('h1').textContent = "Hi, I'm " + profile.name + "!";
 get('#bio').textContent = profile.bio;
+get('#thanks').textContent = profile.thanks;
+get('#support-note').textContent = profile.supportNote;
 const dialog = get('dialog'), code = get('#code'), save = get('#save'), input = get('input');
 function show(title, message) {
   get('#title').textContent = title;
@@ -10,8 +12,12 @@ function show(title, message) {
   dialog.showModal();
 }
 dialog.onclick = event => {
-  if (event.target === dialog && !dialog.matches(':hover')) dialog.close();
+  if (event.target === dialog) dialog.close();
 };
+dialog.addEventListener('close', () => {
+  code.onload = code.onerror = null;
+  code.removeAttribute('src');
+});
 const coffee = get('#coffee');
 if (/^https:\/\/(www\.)?buymeacoffee\.com\/[^/?#]+/i.test(profile.coffeeUrl)) {
   coffee.href = profile.coffeeUrl;
